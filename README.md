@@ -2,7 +2,6 @@ Cloud Hosting Explained
 Author: Satadru Nayak | Date: December 13, 2026
 
 1. Visual Overview
-(Insert your "Cloud Hosting Explained" infographic image here)
 
 2. Understanding the Three Hosting Options
 Choosing the right hosting model affects a business's monthly costs, website speed, uptime, and security posture. Below is a breakdown of the three main hosting options.
